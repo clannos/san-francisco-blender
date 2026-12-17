@@ -1,0 +1,10 @@
+* text=auto eol=lf
+*.json text eol=lf
+*.py text eol=lf
+*.txt text eol=lf
+*.md text eol=lf
+LICENSE text eol=lf
+*.glb binary
+*.zip binary
+*.png binary
+*.jpg binary

@@ -1,0 +1,48 @@
+CLANNOS   /   SAN FRANCISCO
+2023 USGS 3DEP survey   •   Offline Blender edition   •   Partial coverage
+CLANNOS LTD · SC881592 · Registered in Scotland · Registered office: Summit House, 4-5 Mitchell Street, Edinburgh, EH6 7BD
+
+WORLD FILES
+
+© 2026 Clannos. The original contributions to the 3D world files are
+licensed under Creative Commons Attribution 4.0 International (CC BY 4.0).
+https://creativecommons.org/licenses/by/4.0/
+https://creativecommons.org/licenses/by/4.0/legalcode
+
+You may copy, adapt and redistribute the licensed world files, including
+commercially. Credit the creator, include the licence link, indicate changes
+and retain the applicable notices. No endorsement is implied.
+
+Suggested credit
+“San Francisco, USGS 3DEP survey edition” by Clannos, CC BY 4.0
+https://creativecommons.org/licenses/by/4.0/
+Derived from USGS 3DEP lidar, work unit 300449. Note any further changes.
+
+FEDERAL SOURCE
+
+Map services and data available from U.S. Geological Survey, National
+Geospatial Program. The underlying public-domain data remain public domain.
+https://www.usgs.gov/science/science-explorer/maps-and-mapping/navigating-the-national-map
+https://www.fisheries.noaa.gov/inport/item/73386/full-list
+https://www.fisheries.noaa.gov/inport/item/73506/full-list
+
+CA_SanFrancisco_1_B23, WU300449. Clannos sampled the 0.25 m bare-earth
+DEM, segmented the 0.50 m maximum-return raster, screened candidates with
+sampled classified returns, transformed coordinates and generated meshes.
+Inferred roof masses can merge, split, miss or misidentify structures.
+The surfaces are generalised and incomplete. No warranty is given.
+
+SOFTWARE AND MARKS
+
+The world-file licence covers the original contributions to the world.
+The bundled Blender import helper (import_full_sf_clannos.py) ONLY is
+dual-licensed under MIT OR GPL-3.0-or-later (SPDX: MIT OR GPL-3.0-or-later)
+for clean Blender bpy compatibility and ZIP pack redistribution.
+Clannos's private compiler, web app, AI models and CLANNOS™ remain all
+rights reserved. The world-file licence grants no trademark rights.
+
+
+DOCUMENTATION & FULL LICENCE TEXTS
+README.txt / BLENDER-IMPORT-GUIDE.txt are licensed under CC BY 4.0 (© 2026 CLANNOS LTD).
+Full verbatim licence texts are bundled under LICENSES/ (CC-BY-4.0.txt, MIT.txt, GPL-3.0-or-later.txt)
+and summarised in LICENSE. Optional Municipal Extras (DataSF ODC-PDDL-1.0) are excluded from Clean Base packs.

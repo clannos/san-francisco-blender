@@ -1,0 +1,86 @@
+Market Street Block · cd1362f1140e
+clannos-market-street-block.glb · Market Street at Third Street. Includes 39 whole inferred buildings intersecting the block.
+CLANNOS LTD · SC881592 · Registered in Scotland · Registered office: Summit House, 4-5 Mitchell Street, Edinburgh, EH6 7BD
+
+WHAT YOU CAN DO
+Edit this world. Publish and sell your games, films, videos and simulations.
+You can also share or sell the original files. When sharing licensed material,
+include the credits below, keep earlier change notes and say what you changed.
+Keep the same freedoms for the licensed material. Your own work can stay private.
+
+CREDITS TO COPY
+Market Street Block · cd1362f1140e · https://clannos.com/downloads/block/clannos-market-street-block.glb
+© 2026 CLANNOS LTD (Clannos contributions only) · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/
+Creative Commons Attribution 4.0 International · https://creativecommons.org/licenses/by/4.0/
+Clannos changes · Projected to local ENU and quantised to 1/128 m. Terrain sampled, triangulated and clipped to the rectangular export grid. Roof components inferred from survey returns and height rasters, extruded as whole closed solids with terrain-fitted level bases.
+U.S. Geological Survey, National Geospatial Program · 2023 San Francisco Contractor maximum surface-height raster at 0.50 m (usgs_sf_mshr50) · CA_SanFrancisco_1_B23 / Work Unit 300449
+https://prd-tnm.s3.amazonaws.com/?list-type=2&prefix=StagedProducts%2FElevation%2Fmetadata%2FCA_SanFrancisco_B23%2FCA_SanFrancisco_1_B23%2Fspatial_metadata%2Fcontractor_provided%2Fmaximum_surface_height_raster%2F
+US-PUBLIC-DOMAIN · https://www.usgs.gov/faqs/what-are-terms-uselicensing-map-services-and-data-national-map
+Source credit · Source evidence
+usgs_sf_mshr50
+Map services and data available from U.S. Geological Survey, National Geospatial Program.
+CA_SanFrancisco_1_B23:contractor_provided/maximum_surface_height_raster/
+NV5 Geospatial
+300449
+https://www.usgs.gov/3d-elevation-program
+https://prd-tnm.s3.amazonaws.com/StagedProducts/Elevation/metadata/CA_SanFrancisco_B23/CA_SanFrancisco_1_B23/reports/vendor_provided_xml/CA_SanFrancisco_B23_WU300449_ClassifiedPointCloud.xml
+Catalogue terms · https://www.usgs.gov/3d-elevation-program
+Release evidence · https://prd-tnm.s3.amazonaws.com/StagedProducts/Elevation/metadata/CA_SanFrancisco_B23/CA_SanFrancisco_1_B23/reports/vendor_provided_xml/CA_SanFrancisco_B23_WU300449_ClassifiedPointCloud.xml
+Supplementary USGS FAQ · https://www.usgs.gov/faqs/what-are-terms-uselicensing-map-services-and-data-national-map
+Publisher release · https://prd-tnm.s3.amazonaws.com/StagedProducts/Elevation/metadata/CA_SanFrancisco_B23/CA_SanFrancisco_1_B23/reports/vendor_provided_xml/CA_SanFrancisco_B23_WU300449_ClassifiedPointCloud.xml
+Source SHA-256 5e6cb3d22ffb00a6daaf11356bdb1e50c54a7d901488a1eed59d7b498fa54561
+Licence evidence SHA-256 ce90ae9fb8693123608451583219ce643800dcf53dd063d52e9fcf80033bb928
+Changes · Selected survey measurements projected to local coordinates for terrain, shoreline or inferred roofs.
+
+U.S. Geological Survey, National Geospatial Program · 2023 San Francisco 0.25 m hydro-flattened bare-earth OPR DTM (usgs_sf_ql0_dtm_25cm) · CA_SanFrancisco_1_B23 / Work Unit 300449
+https://tnmaccess.nationalmap.gov/api/v1/products?datasets=Original+Product+Resolution+%28OPR%29+Digital+Elevation+Model+%28DEM%29&bbox=-122.53%2C37.696%2C-122.325%2C37.85&max=1000&outputFormat=JSON&prodFormats=GeoTIFF&q=CA_SanFrancisco_B23
+US-PUBLIC-DOMAIN · https://www.usgs.gov/faqs/what-are-terms-uselicensing-map-services-and-data-national-map
+Source credit · Source evidence
+usgs_sf_ql0_dtm_25cm
+Map services and data available from U.S. Geological Survey, National Geospatial Program.
+CA_SanFrancisco_1_B23:Original Product Resolution (OPR) Digital Elevation Model (DEM)
+NV5 Geospatial
+300449
+https://www.usgs.gov/3d-elevation-program
+https://prd-tnm.s3.amazonaws.com/StagedProducts/Elevation/metadata/CA_SanFrancisco_B23/CA_SanFrancisco_1_B23/reports/vendor_provided_xml/CA_SanFrancisco_B23_WU300449_DEM.xml
+Catalogue terms · https://www.usgs.gov/3d-elevation-program
+Release evidence · https://prd-tnm.s3.amazonaws.com/StagedProducts/Elevation/metadata/CA_SanFrancisco_B23/CA_SanFrancisco_1_B23/reports/vendor_provided_xml/CA_SanFrancisco_B23_WU300449_DEM.xml
+Supplementary USGS FAQ · https://www.usgs.gov/faqs/what-are-terms-uselicensing-map-services-and-data-national-map
+Publisher release · https://prd-tnm.s3.amazonaws.com/StagedProducts/Elevation/metadata/CA_SanFrancisco_B23/CA_SanFrancisco_1_B23/reports/vendor_provided_xml/CA_SanFrancisco_B23_WU300449_DEM.xml
+Source SHA-256 03fd8f5ee41c9fe416c3f785fa51fc2a01e0265160e2d60cd1d205eae9a0c83f
+Licence evidence SHA-256 686ad86579cfb3678d645cccb5f709557483b7237c18ccfa3fa1a19bccc8dbea
+Changes · Selected survey measurements projected to local coordinates for terrain, shoreline or inferred roofs.
+
+U.S. Geological Survey, National Geospatial Program · 2023 San Francisco native QL0 classified lidar (usgs_sf_ql0_laz) · CA_SanFrancisco_1_B23 / Work Unit 300449
+https://tnmaccess.nationalmap.gov/api/v1/products?datasets=Lidar+Point+Cloud+%28LPC%29&bbox=-122.53%2C37.696%2C-122.325%2C37.85&max=1000&outputFormat=JSON&q=CA_SanFrancisco_B23
+US-PUBLIC-DOMAIN · https://www.usgs.gov/faqs/what-are-terms-uselicensing-map-services-and-data-national-map
+Source credit · Source evidence
+usgs_sf_ql0_laz
+Map services and data available from U.S. Geological Survey, National Geospatial Program.
+CA_SanFrancisco_1_B23:Lidar Point Cloud (LPC)
+NV5 Geospatial
+300449
+https://www.usgs.gov/3d-elevation-program
+https://prd-tnm.s3.amazonaws.com/StagedProducts/Elevation/metadata/CA_SanFrancisco_B23/CA_SanFrancisco_1_B23/reports/vendor_provided_xml/CA_SanFrancisco_B23_WU300449_ClassifiedPointCloud.xml
+Catalogue terms · https://www.usgs.gov/3d-elevation-program
+Release evidence · https://prd-tnm.s3.amazonaws.com/StagedProducts/Elevation/metadata/CA_SanFrancisco_B23/CA_SanFrancisco_1_B23/reports/vendor_provided_xml/CA_SanFrancisco_B23_WU300449_ClassifiedPointCloud.xml
+Supplementary USGS FAQ · https://www.usgs.gov/faqs/what-are-terms-uselicensing-map-services-and-data-national-map
+Publisher collection · https://catalog.data.gov/dataset/lidar-point-cloud-usgs-national-map-3dep-downloadable-data-collection
+Publisher release · https://prd-tnm.s3.amazonaws.com/StagedProducts/Elevation/metadata/CA_SanFrancisco_B23/CA_SanFrancisco_1_B23/reports/vendor_provided_xml/CA_SanFrancisco_B23_WU300449_ClassifiedPointCloud.xml
+Source SHA-256 6ca976fabc16ec9e31ab0e82fb107fd8dab807e4c2b05b64a2c6073044cfe643
+Licence evidence SHA-256 ce90ae9fb8693123608451583219ce643800dcf53dd063d52e9fcf80033bb928
+Changes · Selected survey measurements projected to local coordinates for terrain, shoreline or inferred roofs.
+Supplied as is. No warranty of accuracy or fitness for a particular use, to the extent the law allows. See CC BY 4.0, section 5.
+END OF CREDITS
+
+WHAT THIS COVERS
+CC BY 4.0 covers only the rights Clannos holds in its contributions.
+Source data keeps its own terms. Public domain material stays free of this claim.
+No endorsement is implied. Check permissions for anything you add.
+Clannos software, compiler, web app, ontology, AI models and CLANNOS™
+are outside this grant. All rights reserved in those Clannos assets.
+
+SAFETY
+Geometry may be estimated or out of date. This is not a safety assessment.
+Never rely on this model for real navigation or collision avoidance.
+This warning adds no licence condition. Your statutory rights are unaffected.

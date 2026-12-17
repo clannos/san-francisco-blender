@@ -1,0 +1,27 @@
+CLANNOS SAN FRANCISCO CLEAN BASE — MULTI-COMPONENT LICENCE SUMMARY
+© 2026 CLANNOS LTD (Company No. SC881592, Edinburgh, Scotland)
+
+This distribution contains distinct components under separate licences:
+
+1. 3D CITY GEOMETRY, MANIFESTS, AUDIT RECEIPTS & IMPORT GUIDE (Clannos contributions only)
+   - Licence: Creative Commons Attribution 4.0 International (CC BY 4.0)
+   - Full text: LICENSES/CC-BY-4.0.txt
+   - Scope: Covers Clannos contributions to the Clean Base .glb files, regional packs,
+     DISTRICTS.json, FULL-SF-PACK-MANIFEST.json, FULL-SF-CITYWIDE-PROOF-STATS.json,
+     and README.txt / BLENDER-IMPORT-GUIDE.txt. Commercial use is permitted; retain
+     credits, notices, source links, and state your edits.
+
+2. UNDERLYING FEDERAL SURVEY DATA (2023 USGS 3DEP, Work Unit 300449)
+   - Status: U.S. Public Domain (U.S. Geological Survey, National Geospatial Program)
+   - Terms: https://www.usgs.gov/faqs/what-are-terms-uselicensing-map-services-and-data-national-map
+   - Public domain data remain free of Clannos copyright claims.
+
+3. BLENDER BATCH IMPORT HELPER (import_full_sf_clannos.py ONLY)
+   - Licence: MIT OR GPL-3.0-or-later (choose either licence)
+   - Full texts: LICENSES/MIT.txt and LICENSES/GPL-3.0-or-later.txt
+
+4. EXCLUDED / SEPARATE ASSETS
+   - Optional Municipal Extras (DataSF ODC-PDDL-1.0, available separately on clannos.com/sf/)
+     are NOT included in Clean Base packs or this repository.
+   - The Clannos compiler, ontology, web application, AI models, and CLANNOS™ brand marks
+     are proprietary (All Rights Reserved).
