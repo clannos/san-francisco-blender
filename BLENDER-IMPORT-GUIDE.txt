@@ -1,13 +1,20 @@
-CLANNOS   /   SAN FRANCISCO                                  BLENDER 4.5
-Survey edition 2023                                  16 Dec 2026
+CLANNOS   /   SAN FRANCISCO                                  BLENDER 4.5+
+Survey edition 2023                                  18 Dec 2026
 
 START HERE
 
 Extract one or more regional ZIPs into the same folder. All packs share
-identical copies of this guide, the licence, the district index and the
+identical copies of the original quick start, the licence, the district index and the
 import helper. Merge the districts folders. Keep the GLB names unchanged.
 
-Open Blender 4.5 LTS in Object Mode. In the Scripting workspace, open
+Import the Market Street Starter Block and regional packs separately.
+The block overlaps sf_-1_-1, sf_-1_0, sf_0_-1 and sf_0_0. The two editions
+have 0/39 shared native roof IDs, so matching IDs cannot remove duplicates.
+To combine them, deduplicate with Expand My World in Clannos Blender Bridge.
+
+Use Blender 4.5 or later in Object Mode. The certified baseline is 4.5 LTS.
+Blender 5.x is allowed but has not been tested here.
+In the Scripting workspace, open
 import_full_sf_clannos.py and click Run Script. Select DISTRICTS.json.
 Choose one district, an installed quadrant or all installed districts.
 The helper verifies each selected file and skips districts already loaded
@@ -17,7 +24,8 @@ The helper uses Blender's bundled glTF importer and requires no downloads.
 Try sf_0_0 at Market Street, sf_-1_3 near Telegraph Hill, sf_-7_-6 on the
 central hills, sf_-14_-5 near the park or sf_-1_-7 in the southeast.
 Use Home to frame all objects, or select a district mesh and press Numpad .
-to frame it. Increase the viewport's Clip End to 30000 m for wide views.
+to frame it. After import the helper raises the viewport Clip End to at
+least 30000 m. For manual GLB imports, set this under View in the sidebar.
 
 An individual GLB also opens through Blender's standard glTF importer.
 Keep its original translation. The helper organises editable mesh objects

@@ -7,18 +7,18 @@
     "LICENSES/GPL-3.0-or-later.txt": "fb981668c18a279e285fc4d83fba1e836cc84dd4daa73c9697d3cfd2d8aca6e0",
     "LICENSES/MIT.txt": "98306608ee6da5a024140533cc3a0e9c9638f09692d8e4f783f6878e419c38a5",
     "README.txt": "a690bc67e6b7193293438b738e1c4b1db7a7ae1349023d7636b86e0ce6bc6e6f",
-    "import_full_sf_clannos.py": "63d60d2b80601e9796e74a3d8b7191c1b99a0c73a34597ff675d5c5745235233"
+    "import_full_sf_clannos.py": "1952745c6b7ba5fb2309180a75d55ec6aaa4bd4a7b919f5dae202b8972eef54d"
   },
   "complete": false,
   "districts_included": 556,
   "districts_requested": 579,
-  "edition": "Clannos San Francisco \u2022 USGS 3DEP survey edition 2023",
+  "edition": "Clannos San Francisco • USGS 3DEP survey edition 2023",
   "licence": "CC BY 4.0 (Clannos 3D contributions only; USGS 3DEP public domain)",
   "limit_bytes": 25165824,
   "pack_count": 19,
   "packs": [
     {
-      "bytes": 4082785,
+      "bytes": 4082986,
       "districts": [
         "sf_0_0",
         "sf_1_0",
@@ -49,10 +49,10 @@
       ],
       "path": "packs/SF-2023-NE-E+00-N+00.zip",
       "quadrant": "NE",
-      "sha256": "e0b7abb739028b4a0dae047450bd0dce33f3df9dd57fe65072045b3d177aa7e9"
+      "sha256": "c5f4d88c739eae2a2c8426beab480749c760b34d6fb57162248f0bba443dff05"
     },
     {
-      "bytes": 838674,
+      "bytes": 838875,
       "districts": [
         "sf_4_8",
         "sf_5_8",
@@ -63,10 +63,10 @@
       ],
       "path": "packs/SF-2023-NE-E+00-N+08.zip",
       "quadrant": "NE",
-      "sha256": "e799fcd8b2f0aead343477090cc24d6452688d5965a06e6b738cd36abf9c9b11"
+      "sha256": "dee3ae0e22f912ce05b5c1341ab5f89dfd13fd8d1ae0b62a21d4eb1060ad5023"
     },
     {
-      "bytes": 11229689,
+      "bytes": 11229890,
       "districts": [
         "sf_-8_0",
         "sf_-7_0",
@@ -115,20 +115,20 @@
       ],
       "path": "packs/SF-2023-NW-E-08-N+00.zip",
       "quadrant": "NW",
-      "sha256": "30047a98dc176c8005db3b8afc78e18f04709b2d9dd39267f2fe6f30f18873b0"
+      "sha256": "1d27de8c7f5f3b1d5346714774c5687c07528269bb0f78ca2ad32e8f95c98d19"
     },
     {
-      "bytes": 218233,
+      "bytes": 218434,
       "districts": [
         "sf_-4_8",
         "sf_-3_8"
       ],
       "path": "packs/SF-2023-NW-E-08-N+08.zip",
       "quadrant": "NW",
-      "sha256": "168914dfd735d91d57036bb244c0f7de6fa29b565627178fb8d256f032ca8dd4"
+      "sha256": "a100013fba1211ffbf94a5db77218c585337795afb9eabaf7c2fb26da03fb5d8"
     },
     {
-      "bytes": 5355541,
+      "bytes": 5355742,
       "districts": [
         "sf_-16_0",
         "sf_-15_0",
@@ -164,20 +164,20 @@
       ],
       "path": "packs/SF-2023-NW-E-16-N+00.zip",
       "quadrant": "NW",
-      "sha256": "9a70cbea9b408b34c79735c071e01d19e2966f02c7a879bd944c89e6f087971e"
+      "sha256": "52d309e0d72f72657304fcea8043f85f45cfea017efcb51e27fe89b112ab12a9"
     },
     {
-      "bytes": 162782,
+      "bytes": 162983,
       "districts": [
         "sf_-18_0",
         "sf_-17_0"
       ],
       "path": "packs/SF-2023-NW-E-24-N+00.zip",
       "quadrant": "NW",
-      "sha256": "4080c775cefe42f5ca27087515c9d40f1b26233eb63e5c8da036611a780ccd68"
+      "sha256": "6b91a2422d5ec1781854ad960889ba806518b492ffa395f6cdfe548a9680ab3b"
     },
     {
-      "bytes": 7783227,
+      "bytes": 7783428,
       "districts": [
         "sf_0_-8",
         "sf_1_-8",
@@ -217,10 +217,10 @@
       ],
       "path": "packs/SF-2023-SE-E+00-N-08.zip",
       "quadrant": "SE",
-      "sha256": "06994c8e5066d263d155edac52793c5e788c40737f1ca27e6c8e24072520b84c"
+      "sha256": "fd9bd20813badb488a25736682b71070505d60def39d64c2f9e9eeb8a3c0a597"
     },
     {
-      "bytes": 11362583,
+      "bytes": 11362784,
       "districts": [
         "sf_0_-16",
         "sf_1_-16",
@@ -282,10 +282,10 @@
       ],
       "path": "packs/SF-2023-SE-E+00-N-16.zip",
       "quadrant": "SE",
-      "sha256": "fbaf0be4ec8c10b09284c559ea2e0accd06dec9571fbbee4fb6deddb291f07be"
+      "sha256": "7f13c557c3b2711c83821b35884defd1384682b0a162cbe57687cdc63f3fcf4a"
     },
     {
-      "bytes": 1560983,
+      "bytes": 1561184,
       "districts": [
         "sf_0_-18",
         "sf_1_-18",
@@ -303,19 +303,19 @@
       ],
       "path": "packs/SF-2023-SE-E+00-N-24.zip",
       "quadrant": "SE",
-      "sha256": "d27619ccc226b643325be17687a99525dce8c1e23cb439bdd0a93db07eca7caa"
+      "sha256": "17406a0ce8a9ba8f92ee881a6e897958f88d07daee44e9afae6ac1a5542c0d27"
     },
     {
-      "bytes": 80778,
+      "bytes": 80979,
       "districts": [
         "sf_8_-13"
       ],
       "path": "packs/SF-2023-SE-E+08-N-16.zip",
       "quadrant": "SE",
-      "sha256": "1ad109e5cd1de5820d3250e48c8fe4809a48892b71eaf64878a6c65f0253d753"
+      "sha256": "368b7cd3432111ad5b3ce7a3bd99cdb886fb36dc2e5efec6cdd69fa2465431ff"
     },
     {
-      "bytes": 18456191,
+      "bytes": 18456392,
       "districts": [
         "sf_-8_-8",
         "sf_-7_-8",
@@ -384,10 +384,10 @@
       ],
       "path": "packs/SF-2023-SW-E-08-N-08.zip",
       "quadrant": "SW",
-      "sha256": "1839fa10ecb8f05b4b3a092dc91260e4b19fd7dff55edf70990ba21491cfcf22"
+      "sha256": "0606cadb7cf19de332328a31796d996c17aa31e50eff2d8bc22fa2c890d1b2a3"
     },
     {
-      "bytes": 17228182,
+      "bytes": 17228383,
       "districts": [
         "sf_-8_-16",
         "sf_-7_-16",
@@ -456,10 +456,10 @@
       ],
       "path": "packs/SF-2023-SW-E-08-N-16.zip",
       "quadrant": "SW",
-      "sha256": "5139a0b42bae9c7abf081b5804271c02e9b8d609b0773fa0adb3dc0d2de69dd1"
+      "sha256": "dc15fd775e7e7d18fdd73c1415c518cb2d580016113a3dc8411b6ac32d506c77"
     },
     {
-      "bytes": 4041813,
+      "bytes": 4042014,
       "districts": [
         "sf_-8_-18",
         "sf_-7_-18",
@@ -480,10 +480,10 @@
       ],
       "path": "packs/SF-2023-SW-E-08-N-24.zip",
       "quadrant": "SW",
-      "sha256": "9c944aa56dc79134ae1a9e5b0013e51bdc05c9301ac10297afe46ad2e52b0f93"
+      "sha256": "989d2be3e6e8983df78c7b168ac651f9011da202b3c9698a3fc14756752820e5"
     },
     {
-      "bytes": 16545594,
+      "bytes": 16545795,
       "districts": [
         "sf_-16_-8",
         "sf_-15_-8",
@@ -552,10 +552,10 @@
       ],
       "path": "packs/SF-2023-SW-E-16-N-08.zip",
       "quadrant": "SW",
-      "sha256": "276cdf0e2491f1cefc09dc61ddb34269a86c40f793b4febd9d1ef08df0a37474"
+      "sha256": "66d669b06ce0947672cd56d05016732da09d051d241e1fab913741cef5e0f2eb"
     },
     {
-      "bytes": 16552446,
+      "bytes": 16552647,
       "districts": [
         "sf_-16_-16",
         "sf_-15_-16",
@@ -624,10 +624,10 @@
       ],
       "path": "packs/SF-2023-SW-E-16-N-16.zip",
       "quadrant": "SW",
-      "sha256": "2a2253ceee5a476e59c611035fa38b2a58376af1d9d745f6c3b2bf2c11d38d4d"
+      "sha256": "053106ecbc5ad9678172656282ce0c08cfdb5c4e8ade1612b66c7878b865f6d2"
     },
     {
-      "bytes": 3653859,
+      "bytes": 3654060,
       "districts": [
         "sf_-16_-18",
         "sf_-15_-18",
@@ -648,10 +648,10 @@
       ],
       "path": "packs/SF-2023-SW-E-16-N-24.zip",
       "quadrant": "SW",
-      "sha256": "e652814540dc27265f4cc93ce358e8d203b4f66fe3a40044352345d10f3ae598"
+      "sha256": "2144a578d0d3f0a8b260e9a8bef3ccead2e7ed8167298012d972ec74cbac6e46"
     },
     {
-      "bytes": 5437243,
+      "bytes": 5437444,
       "districts": [
         "sf_-19_-8",
         "sf_-18_-8",
@@ -682,10 +682,10 @@
       ],
       "path": "packs/SF-2023-SW-E-24-N-08.zip",
       "quadrant": "SW",
-      "sha256": "e9441ff38d1e18adc44e2b26f135f4ecb72a445949604686b0c40457a8cce4b9"
+      "sha256": "96bb6b4b57b7bea2046a1ae53d3ea7c3bf7643d41991a0af13ea99e09481ecdd"
     },
     {
-      "bytes": 3382987,
+      "bytes": 3383188,
       "districts": [
         "sf_-18_-16",
         "sf_-17_-16",
@@ -711,10 +711,10 @@
       ],
       "path": "packs/SF-2023-SW-E-24-N-16.zip",
       "quadrant": "SW",
-      "sha256": "8b5689bde074c219f3b3899fe76575434db1e908b6f25bc42f92149a697a9e71"
+      "sha256": "13d97ea7be72d632702a593f81e23386d340843564ae8a76ef94fa748ac48413"
     },
     {
-      "bytes": 471462,
+      "bytes": 471663,
       "districts": [
         "sf_-18_-18",
         "sf_-17_-18",
@@ -723,11 +723,16 @@
       ],
       "path": "packs/SF-2023-SW-E-24-N-24.zip",
       "quadrant": "SW",
-      "sha256": "e4ce077a8b709b170cfa4f69b10cc050f04c7611d3a0952a1c7d4924dad2ca4f"
+      "sha256": "d931abb8328fa0c395fb72543812f45ecab7c0f6131f4eb758c0f8fff06a7ea9"
     }
   ],
-  "total_pack_bytes": 128080594,
+  "total_pack_bytes": 128448871,
   "code_licence": "MIT OR GPL-3.0-or-later (import_full_sf_clannos.py only)",
-  "total_zip_bytes": 128445052,
-  "largest_zip_bytes": 18456191
+  "total_zip_bytes": 128448871,
+  "largest_zip_bytes": 18456392,
+  "standalone_files": {
+    "README.txt": "bd5d0b6ec70a3b3a209c0874c032f63f6f315c30f0b1bcc7f799ded04daf274b",
+    "LICENSE": "aa035eb3b69440e37627237bb41ae3843935e24a776c69981eeb1692be23f7e7",
+    "LICENSE-AND-CREDITS.txt": "7238c7921f2f3ee685b6eec62ddf1a2827cacc9a0a362b4df88d8993604ccb8a"
+  }
 }

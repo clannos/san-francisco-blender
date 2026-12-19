@@ -43,6 +43,6 @@ rights reserved. The world-file licence grants no trademark rights.
 
 
 DOCUMENTATION & FULL LICENCE TEXTS
-README.txt / BLENDER-IMPORT-GUIDE.txt are licensed under CC BY 4.0 (© 2026 CLANNOS LTD).
+README.txt is licensed under CC BY 4.0 (© 2026 CLANNOS LTD).
 Full verbatim licence texts are bundled under LICENSES/ (CC-BY-4.0.txt, MIT.txt, GPL-3.0-or-later.txt)
 and summarised in LICENSE. Optional Municipal Extras (DataSF ODC-PDDL-1.0) are excluded from Clean Base packs.

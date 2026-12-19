@@ -5,7 +5,11 @@
 # compatibility. Clannos's private compiler, web app, AI models and CLANNOS(TM)
 # branding remain all rights reserved. World .glb files carry CC BY 4.0 (see LICENSE-AND-CREDITS.txt).
 
-"""Import Clannos San Francisco districts into Blender 4.5 LTS.
+"""Import Clannos San Francisco districts into Blender 4.5 or later (4.5 LTS certified).
+
+Import the Market Street Starter Block separately. It overlaps sf_-1_-1,
+sf_-1_0, sf_0_-1 and sf_0_0 with 0/39 shared native roof IDs. The helper
+raises viewport Clip End to at least 30000 m for wide views.
 
 Unzip the regional packs you want into the same directory. Open this script
 in Blender's Scripting workspace and choose Run Script. Pick DISTRICTS.json
@@ -140,7 +144,7 @@ def import_tile(bpy, context, city, layers, row, path):
         scene.unit_settings.scale_length = 1.0
         result = bpy.ops.import_scene.gltf(
             filepath=str(path), merge_vertices=False, import_scene_as_collection=True,
-            import_select_created_objects=False, import_scene_extras=False,
+            import_select_created_objects=False, import_scene_extras=True,
             import_unused_materials=False, import_shading="NORMALS",
         )
     require(result == {"FINISHED"}, f"Blender glTF import failed for {district}.")
@@ -185,7 +189,7 @@ def import_districts(context, manifest_path, scope="ALL", key=""):
     """Import verified GLBs, preserving their native metre-scale transforms."""
     import bpy
 
-    require(tuple(bpy.app.version[:2]) == (4, 5), "Run this helper in Blender 4.5 LTS.")
+    require(tuple(bpy.app.version[:2]) >= (4, 5), "Use Blender 4.5 LTS or later.")
     require(context.mode == "OBJECT", "Switch to Object Mode before importing districts.")
     path, manifest = read_manifest(manifest_path)
     installed, missing = resolve_selection(path, manifest, scope, key)
@@ -242,6 +246,11 @@ def import_districts(context, manifest_path, scope="ALL", key=""):
 
     if imported:
         context.view_layer.update()
+        for screen in bpy.data.screens:
+            for area in screen.areas:
+                for space in area.spaces:
+                    if space.type == "VIEW_3D":
+                        space.clip_end = max(space.clip_end, 30000.0)
     return {"districts": imported, "already_loaded": skipped, "unavailable": missing, "manifest": manifest}
 
 

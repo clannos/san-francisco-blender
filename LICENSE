@@ -8,7 +8,7 @@ This distribution contains distinct components under separate licences:
    - Full text: LICENSES/CC-BY-4.0.txt
    - Scope: Covers Clannos contributions to the Clean Base .glb files, regional packs,
      DISTRICTS.json, FULL-SF-PACK-MANIFEST.json, FULL-SF-CITYWIDE-PROOF-STATS.json,
-     and README.txt / BLENDER-IMPORT-GUIDE.txt. Commercial use is permitted; retain
+     and README.txt. Commercial use is permitted; retain
      credits, notices, source links, and state your edits.
 
 2. UNDERLYING FEDERAL SURVEY DATA (2023 USGS 3DEP, Work Unit 300449)

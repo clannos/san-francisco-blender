@@ -1,10 +1,17 @@
 * text=auto eol=lf
-*.json text eol=lf
-*.py text eol=lf
-*.txt text eol=lf
 *.md text eol=lf
-LICENSE text eol=lf
+FULL-SF-PACK-MANIFEST.json -text
+FULL-SF-CITYWIDE-PROOF-STATS.json -text
+DISTRICTS.json -text
+import_full_sf_clannos.py -text
+LICENSE -text
+LICENSE-AND-CREDITS.txt -text
+README.txt -text
+BLENDER-IMPORT-GUIDE.txt -text
+MARKET-STREET-BLOCK-LICENSE-AND-CREDITS.txt -text
+LICENSES/*.txt -text
 *.glb binary
 *.zip binary
+*.blend binary
 *.png binary
 *.jpg binary

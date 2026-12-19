@@ -24,7 +24,7 @@
     "EPT-RECEIPTS.json": "095847f43916bec3e63efc311c76e19242afe82f4742468d126ff0133e23db75",
     "EXTENT-CHECK.json": "ac78b07a69c63955917271187eea0f460383eed422ecf593fec6ecf3a66034ae",
     "FULL-SF-BLENDER-PROOF-SHEET.png": "e474bbc15735e2072b48cbafe30c4ea71e42ec30b069a5dca3a6d9cf4261b97e",
-    "FULL-SF-PACK-MANIFEST.json": "762a1020139ee732d40fe0f7092c2e0ee379374806b4cf186376770d12c8ca63",
+    "FULL-SF-PACK-MANIFEST.json": "9c3f3f73c6c812edbf17db7d4d3455b0516867ec427546dfee4e4dbd63c3ddda",
     "GEOMETRY-AUDIT.json": "f549ae9fce1a1ec9bad75039e7d72fb8559eed2d535e7f479e83030f3642569e",
     "SOURCE-RECEIPTS.json": "aa11f4292e07d2804b0adfd990edea958b7e785d77af72b55d766f94fc816193",
     "SOURCE-REPLAY.json": "301f59e05f0bb0222403c1b094ff98b7cf517449216890f331647c4f9020b300",
@@ -32,7 +32,7 @@
   },
   "exterior_wall_segments_on_boundary": 8,
   "floating_buildings": 0,
-  "largest_pack_bytes": 18437009,
+  "largest_pack_bytes": 18456392,
   "max_seam_delta_xyz_m": 0.0,
   "neighbor_pairs_present": 1042,
   "neighbor_pairs_without_shared_segments": 2,
@@ -83,14 +83,14 @@
   "seam_scope": "Exact shared 4 m terrain segments only. One-sided coverage ends and missing addresses excluded.",
   "seam_segments_checked": 128930,
   "seam_vertices_checked": 129973,
-  "source_pack_manifest_sha256": "4100e12b3e2617bec8322049f2151a67002476a6e62fcbe605c5edb71c1e917d",
+  "source_pack_manifest_sha256": "9c3f3f73c6c812edbf17db7d4d3455b0516867ec427546dfee4e4dbd63c3ddda",
   "source_replay_matches": 556,
   "status": "Partial survey coverage",
   "surface_source_m": 0.5,
   "terrain_lattice_m": 4,
   "terrain_source_m": 0.25,
   "terrain_triangles": 16868594,
-  "total_pack_bytes": 128080594,
+  "total_pack_bytes": 128448871,
   "total_watertight_buildings": 92778,
   "total_watertight_solids": 99517,
   "unpaired_seam_segments": 57,
@@ -126,5 +126,103 @@
   "usgs_source_tiles_used": 627,
   "water_bridge_return_checks": 461210,
   "water_bridge_return_intersections": 0,
-  "water_test_scope": "Sampled class 9 and 17 return positions inside districts containing exported solids. No whole-district land or water inventory."
+  "water_test_scope": "Sampled class 9 and 17 return positions inside districts containing exported solids. No whole-district land or water inventory.",
+  "upstream_production_manifest_sha256": "4100e12b3e2617bec8322049f2151a67002476a6e62fcbe605c5edb71c1e917d",
+  "packs": [
+    {
+      "path": "packs/SF-2023-NE-E+00-N+00.zip",
+      "bytes": 4082986,
+      "sha256": "c5f4d88c739eae2a2c8426beab480749c760b34d6fb57162248f0bba443dff05"
+    },
+    {
+      "path": "packs/SF-2023-NE-E+00-N+08.zip",
+      "bytes": 838875,
+      "sha256": "dee3ae0e22f912ce05b5c1341ab5f89dfd13fd8d1ae0b62a21d4eb1060ad5023"
+    },
+    {
+      "path": "packs/SF-2023-NW-E-08-N+00.zip",
+      "bytes": 11229890,
+      "sha256": "1d27de8c7f5f3b1d5346714774c5687c07528269bb0f78ca2ad32e8f95c98d19"
+    },
+    {
+      "path": "packs/SF-2023-NW-E-08-N+08.zip",
+      "bytes": 218434,
+      "sha256": "a100013fba1211ffbf94a5db77218c585337795afb9eabaf7c2fb26da03fb5d8"
+    },
+    {
+      "path": "packs/SF-2023-NW-E-16-N+00.zip",
+      "bytes": 5355742,
+      "sha256": "52d309e0d72f72657304fcea8043f85f45cfea017efcb51e27fe89b112ab12a9"
+    },
+    {
+      "path": "packs/SF-2023-NW-E-24-N+00.zip",
+      "bytes": 162983,
+      "sha256": "6b91a2422d5ec1781854ad960889ba806518b492ffa395f6cdfe548a9680ab3b"
+    },
+    {
+      "path": "packs/SF-2023-SE-E+00-N-08.zip",
+      "bytes": 7783428,
+      "sha256": "fd9bd20813badb488a25736682b71070505d60def39d64c2f9e9eeb8a3c0a597"
+    },
+    {
+      "path": "packs/SF-2023-SE-E+00-N-16.zip",
+      "bytes": 11362784,
+      "sha256": "7f13c557c3b2711c83821b35884defd1384682b0a162cbe57687cdc63f3fcf4a"
+    },
+    {
+      "path": "packs/SF-2023-SE-E+00-N-24.zip",
+      "bytes": 1561184,
+      "sha256": "17406a0ce8a9ba8f92ee881a6e897958f88d07daee44e9afae6ac1a5542c0d27"
+    },
+    {
+      "path": "packs/SF-2023-SE-E+08-N-16.zip",
+      "bytes": 80979,
+      "sha256": "368b7cd3432111ad5b3ce7a3bd99cdb886fb36dc2e5efec6cdd69fa2465431ff"
+    },
+    {
+      "path": "packs/SF-2023-SW-E-08-N-08.zip",
+      "bytes": 18456392,
+      "sha256": "0606cadb7cf19de332328a31796d996c17aa31e50eff2d8bc22fa2c890d1b2a3"
+    },
+    {
+      "path": "packs/SF-2023-SW-E-08-N-16.zip",
+      "bytes": 17228383,
+      "sha256": "dc15fd775e7e7d18fdd73c1415c518cb2d580016113a3dc8411b6ac32d506c77"
+    },
+    {
+      "path": "packs/SF-2023-SW-E-08-N-24.zip",
+      "bytes": 4042014,
+      "sha256": "989d2be3e6e8983df78c7b168ac651f9011da202b3c9698a3fc14756752820e5"
+    },
+    {
+      "path": "packs/SF-2023-SW-E-16-N-08.zip",
+      "bytes": 16545795,
+      "sha256": "66d669b06ce0947672cd56d05016732da09d051d241e1fab913741cef5e0f2eb"
+    },
+    {
+      "path": "packs/SF-2023-SW-E-16-N-16.zip",
+      "bytes": 16552647,
+      "sha256": "053106ecbc5ad9678172656282ce0c08cfdb5c4e8ade1612b66c7878b865f6d2"
+    },
+    {
+      "path": "packs/SF-2023-SW-E-16-N-24.zip",
+      "bytes": 3654060,
+      "sha256": "2144a578d0d3f0a8b260e9a8bef3ccead2e7ed8167298012d972ec74cbac6e46"
+    },
+    {
+      "path": "packs/SF-2023-SW-E-24-N-08.zip",
+      "bytes": 5437444,
+      "sha256": "96bb6b4b57b7bea2046a1ae53d3ea7c3bf7643d41991a0af13ea99e09481ecdd"
+    },
+    {
+      "path": "packs/SF-2023-SW-E-24-N-16.zip",
+      "bytes": 3383188,
+      "sha256": "13d97ea7be72d632702a593f81e23386d340843564ae8a76ef94fa748ac48413"
+    },
+    {
+      "path": "packs/SF-2023-SW-E-24-N-24.zip",
+      "bytes": 471663,
+      "sha256": "d931abb8328fa0c395fb72543812f45ecab7c0f6131f4eb758c0f8fff06a7ea9"
+    }
+  ]
 }
